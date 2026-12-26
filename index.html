@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rajavignesh S A | IT student, Coimbatore</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Instrument+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0B1120;--panel:#161F32;--line:#263449;--text:#eaebff;--muted:#a7abd6;--amber:#ffb454;--cyan:#5ee6d0;color-scheme:dark}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{background:var(--bg);color:var(--text);font:16px/1.65 'Instrument Sans',system-ui,sans-serif}
+h1,h2,h3{font-family:'Bricolage Grotesque',system-ui,sans-serif;line-height:1.15}
+a{color:var(--cyan)}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+nav{position:sticky;top:0;z-index:5;display:flex;gap:20px;overflow-x:auto;padding:16px 5vw;background:#0e1233ee;border-bottom:1px solid var(--line);white-space:nowrap}
+nav a{color:var(--muted);text-decoration:none}
+nav a:hover,nav a.on{color:var(--amber)}
+#home{position:relative;min-height:88vh;display:flex;flex-wrap:wrap-reverse;align-items:center;justify-content:center;gap:48px;padding:48px 5vw;overflow:hidden}
+canvas{position:absolute;inset:0;width:100%;height:100%;opacity:.55}
+.intro{position:relative;flex:1 1 320px;max-width:620px}
+h1{font-size:clamp(2.6rem,7vw,5.2rem);font-weight:800}
+.role{font-size:1.3rem;color:var(--cyan);min-height:2.2em;margin:14px 0}
+.intro p{color:var(--muted);max-width:52ch}
+.btn{display:inline-block;margin:26px 12px 0 0;padding:11px 22px;border:2px solid var(--amber);border-radius:40px;color:var(--amber);text-decoration:none;font-weight:600;transition:.25s}
+.btn:hover,.btn.fill{background:var(--amber);color:var(--bg)}
+.btn:hover{transform:translateY(-3px)}
+.photo{position:relative;width:min(300px,70vw);aspect-ratio:1;padding:10px;animation:float 6s ease-in-out infinite}
+.photo::before{content:"";position:absolute;inset:0;border-radius:50%;background:conic-gradient(var(--amber),transparent 35%,var(--cyan) 55%,transparent 85%,var(--amber));animation:spin 7s linear infinite}
+.photo div{position:relative;width:100%;height:100%;border-radius:50%;overflow:hidden;background:var(--panel);display:grid;place-items:center;font:800 4rem 'Bricolage Grotesque',sans-serif;border:6px solid var(--bg)}
+.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+@keyframes spin{to{transform:rotate(1turn)}}
+@keyframes float{50%{transform:translateY(-14px)}}
+section{max-width:1000px;margin:auto;padding:80px 5vw}
+h2{font-size:clamp(1.9rem,4vw,2.8rem);margin-bottom:32px}
+h2::after{content:"";display:block;width:0;height:4px;margin-top:10px;background:var(--amber);transition:width .9s}
+.seen h2::after{width:90px}
+.time{border-left:2px solid var(--line);padding-left:26px}
+.time>div{position:relative;margin-bottom:28px}
+.time>div::before{content:"";position:absolute;left:-34px;top:5px;width:14px;height:14px;border-radius:50%;background:var(--cyan)}
+small,.dim{color:var(--muted);font-size:.92rem}
+.chips{display:flex;flex-wrap:wrap;gap:12px}
+.chips span{padding:10px 20px;border:1px solid var(--line);border-radius:8px;background:var(--panel);transition:.25s}
+.chips span:hover{border-color:var(--cyan);transform:translateY(-4px) rotate(-2deg)}
+.proj{display:grid;grid-template-columns:1fr auto;gap:8px 24px;padding:26px 14px;border-top:1px solid var(--line);transition:.3s}
+.proj:hover{background:var(--panel);padding-left:28px}
+.proj h3,.proj p{grid-column:1}
+.proj p{color:var(--muted)}
+.proj a{grid-column:2;grid-row:1/span 3;align-self:center;font-weight:600}
+h3{font-size:1.35rem;margin-bottom:6px}
+details{border-bottom:1px solid var(--line);padding:16px 0}
+summary{cursor:pointer;font:500 1.3rem 'Bricolage Grotesque',sans-serif}
+details ul{margin:12px 0 0 20px}
+details li{margin-bottom:10px}
+footer{text-align:center;padding:24px;color:var(--muted);border-top:1px solid var(--line)}
+@media(max-width:560px){.proj{display:block}}
+@media(prefers-reduced-motion:reduce){*,*::before{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<nav><a href="#home">Home</a><a href="#about">About Me</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#achievements">Achievements</a><a href="#publications">Publications</a><a href="#contact">Contact</a></nav>
+
+<!--Home-->
+<header id="home">
+  <canvas aria-hidden="true"></canvas>
+  <div class="intro">
+    <h1>Rajavignesh.SA</h1>
+    <div class="role" id="role">Cloud and AWS learner</div>
+    <p>B.Tech Information Technology</p>
+    <p>Passionate about exploring emerging technologies, developing innovative solutions and turning ideas into real-wprld impact.</p>
+    <a class="btn fill" href="#projects">View Projects</a><a class="btn" href="asset/Resume.pdf" target="_blank">View Resume</a>
+  </div>
+  <!-- Put your picture next to this file and name it profile.jpeg -->
+  <div class="photo"><div>RS<img src="asset/profile.jpeg" alt="Photo of Rajavignesh S A" onerror="this.remove()"></div></div>
+</header>
+
+<!-- About Me -->
+<section id="about">
+    <h2>About Me</h2>
+    <h3>Hello, I'm Rajavignesh.SA</h3>
+    <p>
+       I am an aspiring technology professional with a passion for innovation
+       and continuous learning. 
+       I enjoy exploring new technologies, sloving problems and turining
+       creative ideas into meaningful solutions. Mt journey is driven by curiosity, dedication and a vision to make a positive 
+       impact through technology.
+      I believe in continuous learning, creative thinking and building impactful solutions that address real-world challenges.
+    </p>    
+</section>
+ 
+<!--Education-->
+<section id="education"><h2>Education</h2>
+  <div class="time">
+    <div><h3>B.Tech Information Technology</h3>Adithya Institute of Technology, Coimbatore.<br><small>2024 - 2028 | CGPA 8.77 (up to semester 4)</small></div>
+    <div><h3>Higher Secondary (PCM+CS)</h3>PSG Sarvajana Higher Secondary School, Coimbatore.<br><small>2022 - 2023 | Percentage: 79.16%</small></div>
+    <div><h3>SSLC</h3>PSG Sarvajana Higher Secondary School, Coimbatore.<br><small>2020 - 2021 | Percentage: 84.5%</small></div>
+  </div>
+</section>
+
+<!--Skills-->
+<section id="skills"><h2>Skills</h2>
+  <h3>Technical Skills</h3>
+  <div class="chips"><span>Python</span><span>Java</span><span>SQL</span><span>Linux</span><span>GitHub</span><span>AI tools</span></div>
+  <br><h3>Soft Skills</h3>
+  <div class="chips"><span>Problem solving</span><span>Communication</span><span>Teamwork</span><span>Leadership</span><span>Time Management</span></div>
+</section>
+
+<!--Internship-->
+<section id="internship"><h2>Internship</h2>
+<article class="proj"><h3>Amazon Web Services Intern</h3><p><strong></strong>EWB Edutech Private Limited</strong></p><small>September 2026 - October 2026</small><p>Gained practical experience of AWS cloud services, cloud infrastructure, EC2, VPC, Networking and Basics of cloud resources management.</p></article>
+<a class="btn fill" href="asset/AWS Internship Certificate.jpeg" target="blank"> View Certificate</a>
+</section>
+
+<!--Projects-->
+<section id="projects"><h2>Projects</h2>
+  <article class="proj"><h3>SmartQGen AI</h3><p>Question paper generator based on Bloom’s Taxonomy, difficulty, topics and marks.</p><p class="dim">React, Node.js, Python, Flask</p>
+  <a class="btn fill" href="https://github.com/Rajavignesh06/ai-question-paper-generator.git" target="_blank" rel="noopener">View code</a></article>
+  <article class="proj"><h3>SmartOps AI</h3><p>AI-powered platform for intelligence system monitoring, failure detection & automated recovery.</p><p class="dim">Python, Streamlit, Psutil, Scikit-learn, Pandas, Plotly, SQLite.</p>
+  <a class="btn fill" href="https://github.com/Rajavignesh06/SmartOps-AI-Project.git" target="_blank" rel="noopener">View code</a></article>
+  <article class="proj"><h3>AWS VPC peering</h3><p>Private connection between two VPCs, verified between EC2 instances with 0% packet loss.</p><p class="dim">AWS, EC2, VPC, Linux, Networking</p>
+  <a class="btn fill" href="https://github.com/Rajavignesh06/aws-vpc-peering-project.git" target="_blank" rel="noopener">View Report</a></article>
+</section>
+
+<!--Achievements-->
+<section id="achievements"><h2>Achievements</h2>
+  <details><summary>Awards</summary><ul>
+    <li>1st place, paper presentation, PRUTHVI’26, SSN College of Engineering(Shiv Nadar University), Chennai, with cash prize (Sep 2026)</li>
+    <li>2nd place and Best Paper Award, NC-DIGITECHS 2K25, Akshaya College of Engineering &amp; Technology, Coimbatore.</li>
+    <li>Shortlisted, National-Level IPR Innovation Challenge 2026, RAALTECH Solution, Coimbatore.</li></ul></details>
+  <details><summary>Conferences and Seminars</summary><ul>
+    <li>ICIRES-2K26: paper on AI-driven self-healing microservices, Christ The King Engineering College, Coimbatore.</li>
+    <li>ICSSR-sponsored national seminar on digital forensics, AI, blockchain and cloud: paper presented, AVC College of Engineering, Mayiladuthurai.</li>
+    <li>International Conference on Advanced Innovations in Technologies, Arifa Institute of Technology, Nagapattinam.</li>
+    <li>International Conference on India’s Foreign Policy and Strategic Implications, Vivekananda Institute, Coimbatore.</li></ul></details>
+  <details><summary>Hackathons</summary><ul>
+    <li>Smart India Hackathon 2025 and 2026 (internal hackathon shortlist)</li>
+    <li>Chettinad Code Fest Hackathon 2026, OCTS, Karaikudi</li>
+    <li>5-hour hackathon, Jaya College of Engineering, Chennai (Sep 2026)</li></ul></details>
+  <details><summary>Patent</summary><ul>
+    <li>Next Gen EGC: medical image based cancer type prediction using AI. Application no. 202641015442A (Apr 2026)</li></ul></details>
+</section>
+
+<!--Publications-->
+<section id="publications"><h2>Publications</h2>
+  <details><summary>Published in 2026</summary><ul>
+    <li>Self-healing microservice architecture using AI-driven failure prediction and auto recovery (Mar 2026). ISBN 978-81-999447-9-4</li>
+    <li>AI-driven forensic intelligence and automation in digital investigations (Jul 2026). ISBN 978-93-6012-388-8</li></ul></details>
+  <details><summary>Published in 2025</summary><ul>
+    <li>Version-controlled data structures in Python for undo/redo (Aug 2025). ISBN 978-81-991175-3-2</li>
+    <li>Cybersecurity: fraud detection in financial transactions (Apr 2025). ISBN 978-81-984398-8-8</li>
+    <li>Automated fake news detection using machine learning and NLP (Mar 2025). ISBN 978-81-986573-4-3</li>
+    <li>AI-powered real-time stress detection and emotion analysis using Python (Mar 2025). ISBN 978-81-986573-4-3</li></ul></details>
+</section>
+
+<!--Contact details-->
+<section id="contact"><h2>Contact</h2>
+  <p>"Let's Connect, Collaborate & Create Impact".</p>
+  <a class="btn fill" href="mailto:rajavigneshs2020@gmail.com">Email me</a><a class="btn" href="tel:+918220215073">+91 82202 15073</a><a class="btn" href="https://github.com/Rajavignesh06" target="_blank" rel="noopener">GitHub</a>
+  <a class="btn" href="https://www.linkedin.com/in/rajavignesh-sa-a0a704328?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener">LinkedIn</a>
+  <a class="btn" href="asset/Resume.pdf" target="_blank" rel="noopener">View Resume</a>
+</section>
+<footer>Rajavignesh S A, Coimbatore, Tamil Nadu</footer>
+
+<script>
+const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+// typing effect
+const roles = ['Python Learner','Cloud & AWS Learner','AI-Driven Technology Explorer'];
+let r = 0, i = 0, d = 1;
+const el = document.getElementById('role');
+function type(){
+  i += d; el.textContent = roles[r].slice(0, i);
+  let wait = d > 0 ? 70 : 35;
+  if(i === roles[r].length){ d = -1; wait = 1600; }
+  if(i === 0){ d = 1; r = (r+1) % roles.length; }
+  setTimeout(type, wait);
+}
+if(!calm){ el.textContent=''; type(); }
+// network animation
+const c = document.querySelector('canvas'), x = c.getContext('2d');
+let w, h, nodes;
+function size(){
+  w = c.width = c.offsetWidth; h = c.height = c.offsetHeight;
+  nodes = Array.from({length: Math.min(70, w/18|0)}, () => ({x:Math.random()*w, y:Math.random()*h, vx:(Math.random()-.5)*.5, vy:(Math.random()-.5)*.5}));
+}
+function draw(t){
+  x.clearRect(0,0,w,h);
+  nodes.forEach((a,k) => {
+    if(!calm){ a.x += a.vx; a.y += a.vy; }
+    if(a.x<0||a.x>w) a.vx *= -1;
+    if(a.y<0||a.y>h) a.vy *= -1;
+    x.fillStyle = '#5ee6d0'; x.fillRect(a.x-2, a.y-2, 4, 4);
+    for(const b of nodes.slice(k+1)){
+      if(Math.hypot(a.x-b.x, a.y-b.y) < 120){
+        x.strokeStyle = '#2e3675'; x.beginPath(); x.moveTo(a.x,a.y); x.lineTo(b.x,b.y); x.stroke();
+        if(k % 7 === 0){ const p = (t/1500) % 1; x.fillStyle = '#ffb454'; x.fillRect(a.x+(b.x-a.x)*p-2, a.y+(b.y-a.y)*p-2, 4, 4); }
+      }
+    }
+  });
+  if(!calm) requestAnimationFrame(draw);
+}
+size(); draw(0); addEventListener('resize', () => { size(); if(calm) draw(0); });
+// heading underline and active menu link
+const links = document.querySelectorAll('nav a');
+const io = new IntersectionObserver(es => es.forEach(e => {
+  if(!e.isIntersecting) return;
+  e.target.classList.add('seen');
+  links.forEach(a => a.classList.toggle('on', a.hash === '#' + e.target.id));
+}), {rootMargin:'-30% 0px -60% 0px'});
+document.querySelectorAll('header, section').forEach(s => io.observe(s));
+</script>
+</body>
+</html>
